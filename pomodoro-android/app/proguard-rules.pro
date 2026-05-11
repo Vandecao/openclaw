@@ -1,0 +1,2 @@
+-dontwarn kotlinx.serialization.**
+-keep class kotlinx.serialization.** { *; }
